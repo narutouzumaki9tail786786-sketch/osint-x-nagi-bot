@@ -1,0 +1,13 @@
+python-telegram-bot==22.8
+aiohttp
+Flask==3.0.0
+waitress==2.1.2
+pymongo[srv]
+dnspython
+python-dotenv
+reportlab
+Pillow
+pytz
+
+
+cloudscraper
